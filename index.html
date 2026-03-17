@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ưu đãi 30/4 - Nắng Vàng Rực Rỡ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+   <div class="header-top">
+
+         <nav class="navbar">
+        <ul class="navbar__list">
+          <li class="navbar__item"><a class="navbar__link" href="http://lanem.id.vn/">Trang chủ</a></li>
+          <li class="navbar__item"><a class="navbar__link" href="http://lanem.id.vn/san-pham">Sản phẩm</a></li>
+          <li class="navbar__item"><a class="navbar__link" href="http://lanem.id.vn/trang-tin-tuc">Bài viết</a></li>
+          <li class="navbar__item"><a class="navbar__link" href="http://lanem.id.vn/lien-he">Liên hệ</a></li>
+        </ul>
+       </nav>
+      </div>
+      </header>
+
+  <main>
+<section class="story-section">
+
+<h2 class="story-title">ĐỘC LẬP - TỰ DO - HẠNH PHÚC</h2>
+
+    <div class="story-images">
+
+    <img src="http://cdn8792.cdn4s11.io.vn/media/477-3228-3566.webp" class="reveal">
+
+    <img src="http://cdn8792.cdn4s11.io.vn/media/dat-3902-4065-9386.webp" class="reveal">
+    
+    <img src="http://cdn8792.cdn4s11.io.vn/media/image3.webp" class="reveal">
+</div>
+</section>
+<script>
+window.addEventListener("DOMContentLoaded", function () {
+  const reveals = document.querySelectorAll(".reveal");
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("active");
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  reveals.forEach(el => observer.observe(el));
+});
+</script>
+
+    <section id="offers" class="section section--highlight">
+      <h1 class="section__title">Ưu đãi đặc biệt chỉ trong dịp 30/4</h1>
+      
+      <div class="cards">
+        <article class="card">
+          <h3 class="card__title">Combo chăm sóc da mềm mượt</h3>
+          <p class="card__desc">Sữa rửa mặt + serum dưỡng ẩm + kem chống nắng, giảm 30% ngay trong tháng lễ.</p>
+          <div class="card__footer">
+            <span class="card__price">Giảm chỉ từ <strong>399.000₫</strong></span>
+            <a class="card__btn" href="#">Mua ngay</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Voucher quà tặng 100K</h3>
+          <p class="card__desc">Dành cho đơn hàng từ 499k, nhận ngay voucher giảm tiếp 100k (số lượng có hạn).</p>
+          <div class="card__footer">
+            <span class="card__price">Mã: <strong>LE30APR</strong></span>
+            <a class="card__btn" href="#">Nhận mã</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Gói quà Gia đình Yêu thương</h3>
+          <p class="card__desc">Buổi trải nghiệm mini spa tại nhà cùng 3 sản phẩm cao cấp, tặng kèm túi quà lễ.</p>
+          <div class="card__footer">
+            <span class="card__price">Giá chỉ <strong>699.000₫</strong></span>
+            <a class="card__btn" href="#">Đặt ngay</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section__title">Tại sao chọn chúng tôi?</h2>
+      <ul class="benefits">
+        <li class="benefit">
+          <h3>Thương hiệu uy tín</h3>
+          <p>Sản phẩm chính hãng, được kiểm nghiệm an toàn cho mọi loại da.</p>
+        </li>
+        <li class="benefit">
+          <h3>Giao hàng nhanh</h3>
+          <p>Hoàn toàn miễn phí giao hàng trong dịp lễ, giao đến tận tay trong 1-2 ngày.</p>
+        </li>
+        <li class="benefit">
+          <h3>Hỗ trợ 24/7</h3>
+          <p>Đội ngũ tư vấn luôn sẵn sàng giải đáp mọi thắc mắc của bạn.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section section--cta">
+      <div class="cta">
+        <h2 class="cta__title">Sẵn sàng tỏa sáng giữa nắng hè?</h2>
+        <p class="cta__text">Nhanh tay đặt ngay ưu đãi 30/4 trước khi kết thúc. Mùa lễ, làn da êm mượt, tinh thần tươi mới!</p>
+        <a class="btn btn--primary" href="#offers">Nhận ưu đãi</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>&copy; 2026 - Chúc bạn có kỳ nghỉ lễ 30/4 thật ý nghĩa.</p>
+  </footer>
+</body>
+</html>
